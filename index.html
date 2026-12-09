@@ -66,7 +66,7 @@ try{
  const path=new THREE.Mesh(new THREE.PlaneGeometry(7,50),pathMat);path.rotation.x=-Math.PI/2;path.position.set(0,.005,-12);scene.add(path);
  // Model loading: the GLB contains its own texture.
  document.querySelector('#loadtext').textContent='Loading ROBLOX Boy…';
- const gltf=await new GLTFLoader().loadAsync('./models/ROBLOXBoyR15.glb');
+ const gltf=await new GLTFLoader().loadAsync('./models/ROBLOXBoyR15.glb?v=ce9dfb2');
  const source=gltf.scene;
  source.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;if(o.material){o.material.side=THREE.DoubleSide;}}});
  const box=new THREE.Box3().setFromObject(source),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
